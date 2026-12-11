@@ -3,7 +3,7 @@
 Université Paris-Saclay MSc Artificial Intelligence student.
 
 
-Applied AI @ Microsoft
+AI Engineer @ ComIT International
 
 
 I work on applied machine learning systems across scientific ML, neural operators, retrieval/RAG, and computer vision.
